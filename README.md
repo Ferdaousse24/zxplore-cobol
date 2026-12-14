@@ -39,7 +39,13 @@ Je me forme au développement mainframe (COBOL, JCL, z/OS) dans le cadre d'une r
 - PS (séquentiel), PDS (partitionné, avec des membres), VSAM (KSDS, ESDS, RRDS).
 - Attributs RECFM, LRECL et BLKSIZE. Allocation en pistes (TRK) ou en cylindres (CYL).
 - Un KSDS est un cluster de 3 éléments (cluster, DATA, INDEX) et se charge dans l'ordre croissant des clés.
-
+- 
+### Assembleur
+- Chaîne de construction : source (`.s`) → `as` (assemblage) → objet (`.o`) → `ld` (édition de liens) → exécutable.
+- Structure d'un programme : liaison standard (entrée et retour à l'appelant), logique principale, sous-programmes et zones de travail.
+- Instructions de base : `MVI`, `MVC` (déplacement de données), `BCT` (boucle avec compteur), `BAS` (appel de sous-programme).
+- Pas d'instruction d'affichage : le programme passe par un service système (`BPX1WRT`).
+- 
 ### Diagnostic
 - Lire la sortie d'un job (spool : JESMSGLG, SYSPRINT, SYSOUT) pour comprendre une erreur.
 - Codes retour (CC 0000, 0004, 0008, 0012…), ABEND et messages IDCAMS (`IDC…`).
